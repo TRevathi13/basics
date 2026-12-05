@@ -10,8 +10,6 @@ public class Conver_String_to_number {
         sc.nextLine();
         while (t-- > 0) {
             String s = sc.nextLine();
-
-
             long num=0;
             for(int i=0;i<s.length();i++){
                 int a=s.charAt(i)-'0';
@@ -19,6 +17,5 @@ public class Conver_String_to_number {
             }
             System.out.println(num);
         }
-
     }
 }
