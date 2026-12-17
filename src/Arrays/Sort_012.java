@@ -3,7 +3,7 @@ package Arrays;
 import java.util.Scanner;
 
 public class Sort_012 {
-    public static int sort(int[] arr,int n){
+    public static int[] sort(int[] arr,int n){
         int low=0;
         int mid=0;
         int high=n-1;
@@ -34,6 +34,9 @@ public class Sort_012 {
         for(int i=0;i<n;i++){
             arr[i]=sc.nextInt();
         }
-        System.out.println(sort(arr,n));
+        sort(arr,n);
+        for(int x:arr){
+            System.out.print(x+" ");
+        }
     }
 }
