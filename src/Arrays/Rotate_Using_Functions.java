@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class Rotate_Using_Functions {
     static void rotate(int nums[],int k){
-        int n=nums.length;
+        int n=nums.length; //using ArrayList use size()
         k=k%n;
 
         reverse(nums,0,k-1);
@@ -15,9 +15,9 @@ public class Rotate_Using_Functions {
     static void reverse(int nums[], int start,int end){
 
         while(start<end){
-            int temp=nums[start];
-            nums[start]=nums[end];
-            nums[end]=temp;
+            int temp=nums[start]; //arr.get(left)
+            nums[start]=nums[end];//arr.set(left, arr.get(right))
+            nums[end]=temp;       // arr.set(left,right)
             start++;
             end--;
         }
